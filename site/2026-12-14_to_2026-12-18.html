@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 技術週報｜2026年12月14日–12月18日｜AI 技術週報</title><style>
+:root{--bg:#f6f8fb;--panel:#fff;--ink:#172033;--muted:#667085;--line:#e5e9f0;--accent:#635bff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}.sidebar{background:#111827;color:#dbe4f0;padding:28px 20px;position:sticky;top:0;height:100vh;overflow:auto}.brand{font-size:22px;font-weight:800;color:#fff;margin-bottom:26px}.brand small{display:block;color:#9aa7b8;font-size:12px;font-weight:500;margin-top:2px}.year{font-weight:800;color:#fff;margin:22px 0 6px}.nav a{display:block;color:#aebbd0;text-decoration:none;padding:5px 0;font-size:14px}.nav a:hover,.nav a.active{color:#fff}.main{max-width:1000px;width:100%;padding:56px clamp(24px,6vw,88px)}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(32px,5vw,58px);line-height:1.1;margin:10px 0 18px}.hero p{color:var(--muted);font-size:18px;max-width:700px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;margin-top:30px;box-shadow:0 10px 35px #1d2a4a0b}.card h2{margin-top:0}.meta{color:var(--muted);font-size:14px}.content h1{font-size:32px;line-height:1.25}.content h2{font-size:23px;border-bottom:1px solid var(--line);padding-bottom:7px;margin-top:34px}.content h3{font-size:18px}.content a{color:var(--accent)}.content blockquote{border-left:4px solid var(--accent);margin-left:0;padding-left:18px;color:var(--muted)}.content code{background:#eef1f7;padding:2px 5px;border-radius:4px}.content pre{overflow:auto;background:#111827;color:#e5e7eb;padding:16px;border-radius:10px}.source{background:#f3f5ff;border-left:4px solid var(--accent);padding:12px 15px;margin:15px 0}.empty{color:var(--muted)}@media(max-width:760px){.layout{display:block}.sidebar{position:relative;height:auto}.main{padding:34px 20px}}
+</style></head><body><div class="layout"><aside class="sidebar"><div class="brand"><a href="index.html" style="color:#fff;text-decoration:none">AI 技術週報</a><small>AI Engineering & Research</small></div><nav class="nav"><div class="year">2026</div><a href="2026-12-14_to_2026-12-18.html">12月14日週｜AI 技術週報｜2026年12月14日–12月18日</a><a href="2026-12-07_to_2026-12-11.html">12月07日週｜AI 技術週報｜2026年12月07日–12月11日</a><a href="2026-11-30_to_2026-12-06.html">11月30日週｜AI 技術週報｜2026年11月30日–12月06日</a></nav></aside><main class="main"><div class="eyebrow">WEEKLY DIGEST</div><section class="content"><div class="card"><p class="meta">2026-12-14</p><h1>AI 技術週報｜2026年12月14日–12月18日</h1>
+<li>搜尋範圍：2026-12-14 至 2026-12-18</li>
+<li>本週共整理：7 點</li>
+<h2>1. 【電腦代理／AI 開發工具】OpenAI Skydive 公開介紹</h2>
+<p>日期：2026-12-17</p>
+<p>重點：OpenAI Developer Community 公開介紹 Skydive，主打在 macOS ChatGPT 桌面環境以語音或文字操作電腦，能看螢幕、點擊、輸入與跨應用程式導航。</p>
+<p>為什麼值得看：這把 agent 的範圍從程式碼與瀏覽器延伸到一般桌面軟體；實務上仍需關注權限、確認機制與可追溯性。</p>
+<p>資料來源：OpenAI Developer Community — https://community.openai.com/c/announcements/6</p>
+<h2>2. 【Coding agent／MCP／安全】Claude Code v2.1.349–v2.1.352</h2>
+<p>日期：2026-12-16–2026-12-17</p>
+<p>重點：官方 GitHub release 包含 MCP server 事件訂閱（opt-in beta）、Claude Platform API 文件 plugin、工具參數的 deny/ask 規則、pluginRedirects，以及跨 stacked branches 的 code review。</p>
+<p>為什麼值得看：更新同時強化 MCP 可觀測性、企業治理與多分支 review；也提醒團隊需把工具權限與 marketplace 來源納入供應鏈管理。</p>
+<p>資料來源：Anthropic Claude Code Releases — https://github.com/anthropics/claude-code/releases</p>
+<h2>3. 【開源 AI 工具／Coding agent】OpenAI Codex repository 持續高頻開發</h2>
+<p>日期：2026-12-17–2026-12-18</p>
+<p>重點：GitHub 官方頁顯示 openai/codex 是可在終端機執行的 coding agent；本週可見多筆提交，涉及 TUI、worker task execution、transcript、成本預算與 app server。查詢日 2026-12-18：約 139k stars、157 open pull requests。</p>
+<p>近期可驗證訊號：2026-12-17 有多筆提交；repo 頁於 2026-12-18 更新。</p>
+<p>為什麼值得看：它把 agent 的品質焦點從「能否產生程式碼」推向執行隔離、記錄、成本控制與可恢復工作流，與 agentic engineering 的工程化方向直接相關。</p>
+<p>GitHub：OpenAI Codex — https://github.com/openai/codex</p>
+<h2>4. 【開源 AI 工具／安全／CI】OpenAI Fence</h2>
+<p>日期：2026-12-17</p>
+<p>重點：openai/fence 是早期開發中的 Rust 專案，GitHub 標示用途涵蓋 security、CI/CD 與 supply-chain security；查詢日 2026-12-18：約 193 stars、2 issues、1 pull request。</p>
+<p>近期可驗證訊號：GitHub 官方組織頁顯示 2026-12-17 更新。</p>
+<p>為什麼值得看：當 coding agent 能自行改檔、執行命令與產出 artifact，建置邊界、供應鏈與 CI gate 會成為部署前的必要控制點；此專案仍早期，應先審閱程式碼與威脅模型。</p>
+<p>GitHub：OpenAI Fence — https://github.com/openai/fence</p>
+<h2>5. 【研究論文／Agentic engineering】Software Engineering 3.0</h2>
+<p>日期：2026-12-16</p>
+<p>重點：arXiv 論文提出 specification-driven 的 agentic engineering 框架，將規格、agent 執行、品質 gate、證據、風險與決策連成生命週期；作者明確說明效用仍待實證，不是已建立的結果。</p>
+<p>為什麼值得看：它提供評估 coding agent 的共同語言：輸入規格品質、harness 控制與輸出驗證，而不只看 repository-level task success。</p>
+<p>資料來源：arXiv — https://arxiv.org/abs/2612.25996</p>
+<h2>6. 【開源系統／Agent runtime】GCPU：把 agent 工具迴圈放進 NVIDIA GPU</h2>
+<p>日期：2026-12-16</p>
+<p>重點：Generated Computers 發布 GCPU 開源 OS；其設計讓模型、檔案與工具留在 GPU 記憶體，並以單一持續執行的 GPU 程式減少 CPU round-trip。官方效能數字仍是開發者主張，外部報導指出可執行 Bash、Git、Python 與 SQLite。</p>
+<p>為什麼值得看：若能經過獨立 benchmark 與安全審查，agent 的 tool-call latency、隔離方式與部署硬體邊界都可能改變；目前不能把 130× 宣稱當成已證實結果。</p>
+<p>資料來源：Tom’s Hardware（含 GitHub 原始專案連結）— https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu</p>
+<h2>7. 【重要人物／工程實作】本週人物來源檢查結果</h2>
+<p>日期：2026-12-14–2026-12-18</p>
+<p>重點：本週搜尋 Andrej Karpathy、Simon Willison、Lilian Weng 的本人網站／公開貼文。Karpathy 的官方 blog 最新可見文章不是本週新文；Lilian Weng 的 blog 最新可見文章為 2026-07-04；Simon Willison 有本週公開活動與貼文索引，但本次未取得可完整驗證、且直接屬於本週的單一原始文章頁面，因此不把索引摘要當成新文納入。</p>
+<p>為什麼值得看：明確區分「本週新發布」與「近期仍有影響的舊文」，避免把搜尋摘要或轉述誤報為本週文章。</p>
+<p>資料來源：Karpathy blog — https://karpathy.github.io/；Lil’Log — https://lilianweng.github.io/；Simon Willison — https://simonwillison.net/about/</p>
+<h2>Facebook 公開粉專／公開貼文</h2>
+<p>本週未納入可驗證 Facebook 項目。已以 <code>site:facebook.com</code> 搜尋，但 Facebook 受 robots/access 限制，無法完整讀取貼文內容與日期；因此不引用搜尋摘要，也不猜測其內容。Facebook 搜尋限制：無法完整讀取。</p>
+<h2>搜尋與整理方式</h2>
+<li>搜尋類別：AI 軟體開發與 coding agents、模型/API/開發者工具、工程實作與研究論文、重要人物公開來源、GitHub 開源 AI 工具／Skill／MCP／framework、Facebook 公開內容。</li>
+<li>納入來源類型：官方 blog、官方 changelog、官方 GitHub repository/release/commit、arXiv、研究機構與作者本人網站；媒體只用於補充 GCPU 的發布脈絡，技術結論以可取得的原始資料為準。</li>
+<li>GitHub 數字：stars、issues、pull requests 為 2026-12-18 查詢時官方 GitHub 頁面顯示值；star 數代表當時總數，不是本週增量。近期活躍度以官方更新、release 或 commit 記錄表示。</li>
+<li>Facebook 限制：已搜尋公開頁／貼文，但 robots/access 阻擋完整讀取；未把無法驗證的項目列為週報事實。</li></div></section></main></div></body></html>
